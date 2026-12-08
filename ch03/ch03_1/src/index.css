@@ -1,0 +1,7 @@
+/* 구글 머티리얼 아이콘 설정 */
+/* @import url("https://fonts.googleapis.com/icon?family=Material+Icons"); */
+
+.material-icons {
+  font-family: "Material Icons";
+  display: inline-block;
+}
